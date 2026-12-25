@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+alerts.jsonl
+baseline.json
+lab/
+dist/
+*.egg-info/
+tests/
+tools/
